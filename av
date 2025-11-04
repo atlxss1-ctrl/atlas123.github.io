@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Betül</title>  
+    </head> 
+    <body>
+        
+
+        <h1>
+           Babaya Mektup - Franz Kafka
+        </h1>
+        <br>
+        <img src="kafka.jpg" width="350" height="250"style="float: right; clear: right; margin-bottom: 5%;margin-right: 20%;">
+
+     <img src="katya.jpg" width="350" height="250" style="float: right; clear: right; margin-bottom:5%;margin-right: 20%;">
+     
+        <p>Franz Kafka'nın "Babaya Mektup" adlı eseri , yazarın babası Hermann Kafka'ya hitaben 1919 yılında kaleme aldığı derin kişisel ve psikolojik içgörülerle dolu bir mektuptur.Kafka , mektubunda babasının otoriter ve baskın kişiliğinin kendi üzerinde yarattığı deriin etkileri anlatır.Babası Hermann, Kafka'yı güçlü kendine güvenen ve zorba bir figür olarak tasvir ederken , kendisini zayıf ,çekingen ve özgüvensiz bir figür olarak tasvir eder</p>
+
+        <p>Mektupta, Kafka’nın babasının eleştirel tutumunun onun sosyal ilişkilerini nasıl etkilediği de ele alınır. Babası, Kafka’nın arkadaşlıklarını ve ilişkilerini sürekli eleştirerek, onun insanlarla sağlıklı bağlar kurmasını engellemiştir. Bu durum, Kafka’nın toplum içinde yabancılaşmasına ve içe dönük bir yaşam sürmesine neden olmuştur. Ayrıca, babasının yazarlık kariyerine olan ilgisizliği ve küçümseyici tavrı, Kafka’nın yazma konusundaki özgüvenini zedelemiş ve edebi çalışmalarını olumsuz etkilemiştir. ​</p>
+
+
+        <p>“Babaya Mektup”, sadece Kafka’nın kişisel deneyimlerini değil, aynı zamanda baba-oğul ilişkilerinin evrensel dinamiklerini de yansıtır. Eserde, otorite figürleriyle yaşanan çatışmaların bireyin psikolojisi üzerindeki etkileri derinlemesine incelenir. Kafka’nın içsel dünyasını ve eserlerindeki temaların kökenini anlamak isteyen okuyucular için bu mektup, önemli ipuçları sunar. ​</p>
+    <style>
+        p{
+            font-family: Georgia, 'Times New Roman', Times, serif; font-size: 135%;text-align: left;margin-right: 50%;padding-left: 110px;
+        }
+        h1{
+            text-align: center;font-size: 280%;
+        }
+    </style>
+    </body>
+</html>
